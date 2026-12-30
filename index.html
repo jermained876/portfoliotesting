@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QA and test automation for startups</title>
+  <meta name="description" content="Part-time QA and Playwright automation for early-stage startups where developers still test their own code.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="wordmark" href="#top">QA &amp; Test Automation</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#work">Sample work</a>
+        <a href="#about">About</a>
+        <a class="nav-action" href="#contact">Book an audit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <h1>The tester your startup doesn’t have yet.</h1>
+        <div class="hero-intro">
+          <p class="lead">Part-time QA and Playwright automation for early-stage startups where developers still test their own code.</p>
+          <a class="btn" href="#contact">Book a test audit</a>
+        </div>
+
+        <div class="story">
+          <div class="story-intro">
+            <h2>How I catch a bug before your customers do</h2>
+            <p>A bug is a mistake in your app or website. Testing means finding those mistakes before you release, while they are still easy to fix. Here is an example from an online shop.</p>
+          </div>
+          <div class="story-steps">
+            <div class="story-step story-step--found">
+              <h3 class="item-title">1. I find the problem</h3>
+              <p>I use your app the way a customer would. I enter a discount code, and the price goes up instead of down.</p>
+              <p class="story-result">Your customers would have been overcharged</p>
+            </div>
+            <div class="story-step story-step--reported">
+              <h3 class="item-title">2. I send you a clear report</h3>
+              <p>Your developer gets the exact steps, a screenshot, and what should have happened, so there is no guessing.</p>
+              <p class="story-result"><a href="#work">See the sample report</a></p>
+            </div>
+            <div class="story-step story-step--fixed">
+              <h3 class="item-title">3. I check the fix</h3>
+              <p>Once it is fixed, I test it again. Then I add an automated test, so the same bug can’t come back unnoticed.</p>
+              <p class="story-result">Safe to release</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services container" id="services">
+      <h2 class="section-title">How I help <span class="nowrap">early-stage</span> teams</h2>
+      <div class="service-grid">
+        <article class="service service--wide">
+          <div class="service-text">
+            <h3>Test audit</h3>
+            <p>A one-time, fixed-price review before a launch or big release. You get a prioritised list of bugs and risks, and a plan for what to test first.</p>
+          </div>
+          <ol class="rows rows--roomy plain-list" aria-label="Sample audit list">
+            <li><strong>Discount raises the cart total</strong><span class="is-bad">Fix first</span></li>
+            <li><strong>Reset link works twice</strong><span class="is-bad">Fix first</span></li>
+            <li><strong>Long names overlap on phones</strong><span>Fix next</span></li>
+          </ol>
+        </article>
+
+        <article class="service service--yellow">
+          <div class="service-text">
+            <h3>Manual and exploratory testing</h3>
+            <p>Hands-on testing of each release across browsers and devices, so your developers can keep building instead of testing.</p>
+          </div>
+          <p class="service-coverage">Chrome, Firefox, Safari, on desktop and phone</p>
+        </article>
+
+        <article class="service">
+          <div class="service-text">
+            <h3>Monthly QA retainer</h3>
+            <p>A set number of hours each month for regression testing and release checks: a part-time tester without a full-time hire.</p>
+          </div>
+          <ol class="rows plain-list" aria-label="Sample month">
+            <li><span>Week 1</span><strong>Regression tests</strong></li>
+            <li><span>Week 2</span><strong>Release check</strong></li>
+            <li><span>Week 3</span><strong>Regression tests</strong></li>
+            <li><span>Week 4</span><strong>Release check</strong></li>
+          </ol>
+        </article>
+
+        <article class="service service--wide service--dark">
+          <div class="service-text">
+            <h3>Playwright automation</h3>
+            <p>A test framework built for your app, with core tests that run on every code change and catch regressions while your team keeps shipping.</p>
+          </div>
+          <pre class="code" tabindex="0" aria-label="Sample Playwright test"><b>test</b>('discount lowers the total', async ({ page }) =&gt; {
+  await page.goto('/cart');
+  await page.getByLabel('Discount code').fill('SAVE10');
+  await page.getByRole('button', { name: 'Apply' }).click();
+  await <b>expect</b>(page.getByTestId('total'))
+    .toHaveText('$45.00');
+});</pre>
+        </article>
+      </div>
+    </section>
+
+    <section class="process container" id="process">
+      <h2 class="section-title">How we work together</h2>
+      <ol class="steps plain-list">
+        <li>
+          <div>
+            <h3 class="item-title">Intro call</h3>
+            <p>You tell me about your product and what worries you.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3 class="item-title">Scope and quote</h3>
+            <p>I send a fixed price and timeline.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3 class="item-title">Testing</h3>
+            <p>I test, and report bugs as I find them.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3 class="item-title">Report and handoff</h3>
+            <p>You get a clear summary and next steps.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="work" id="work">
+      <div class="container">
+        <h2 class="section-title">Sample work</h2>
+        <div class="work-grid">
+          <article class="report">
+            <div class="report-meta">
+              <span>Sample bug report</span>
+              <span class="is-bad">High severity</span>
+            </div>
+            <h3>Discount code is added to the cart total, not taken off</h3>
+            <div class="report-steps">
+              <h4>Steps</h4>
+              <ol>
+                <li>Sign in and add three items worth $50.00</li>
+                <li>Enter the code SAVE10 and press Apply</li>
+                <li>Read the total</li>
+              </ol>
+            </div>
+            <div class="report-totals">
+              <div>
+                <h4>Expected</h4>
+                <p class="amount amount--expected">$45.00</p>
+              </div>
+              <div>
+                <h4>Actual</h4>
+                <p class="amount amount--actual">$55.00</p>
+              </div>
+            </div>
+          </article>
+
+          <div class="upcoming">
+            <article>
+              <h3 class="item-title">Playwright demo project</h3>
+              <p>A public test framework with reusable page objects and tests that run in CI on every push.</p>
+              <p class="upcoming-status">Coming soon</p>
+            </article>
+            <article>
+              <h3 class="item-title">Sample test plan</h3>
+              <p>An example plan showing how I scope risk, coverage, and test priorities for a web app.</p>
+              <p class="upcoming-status">Coming soon</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="expertise" id="expertise">
+      <div class="container">
+        <h2 class="section-title">Automation testing expertise</h2>
+        <div class="expertise-grid">
+          <div>
+            <h3>Build</h3>
+            <p>Maintainable Playwright frameworks with reusable page objects, fixtures, and clean test data.</p>
+            <ul class="plain-list">
+              <li>Playwright</li>
+              <li>TypeScript</li>
+              <li>Page object pattern</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Run</h3>
+            <p>Tests that run on every code change in CI across Chromium, Firefox, and WebKit.</p>
+            <ul class="plain-list">
+              <li>GitHub Actions CI</li>
+              <li>Cross-browser testing</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Report</h3>
+            <p>Clear HTML reports and failure traces, so developers can fix bugs fast.</p>
+            <ul class="plain-list">
+              <li>Visual regression</li>
+              <li>Test reporting and traces</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about container" id="about">
+      <div class="about-text">
+        <h2 class="section-title">About me</h2>
+        <p class="about-lead">I’m a Senior QA Developer based in Jamaica. I build and run automated tests for web applications, and I work alongside design teams, so I catch usability problems as well as broken code.</p>
+        <p class="about-note">I work with early-stage startups that don’t have a tester yet, and I take on a small number of clients at a time.</p>
+      </div>
+      <div class="certifications">
+        <h2>Certifications</h2>
+        <!-- TODO: replace these three placeholders, or remove this block -->
+        <ul class="plain-list">
+          <li>
+            <div class="cert-name">[Certification name]</div>
+            <div class="cert-source">Issuing body, year</div>
+          </li>
+          <li>
+            <div class="cert-name">[Certification name]</div>
+            <div class="cert-source">Issuing body, year</div>
+          </li>
+          <li>
+            <div class="cert-name">[Course or degree]</div>
+            <div class="cert-source">Institution, year</div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2>Let’s test your product</h2>
+        <p class="lead">Tell me about your product, your team size, and your next release date. I’ll reply with how I’d approach a test audit.</p>
+        <!-- TODO: put the real email address in both places on the next line -->
+        <a class="btn" href="mailto:you@yourdomain.com">you@yourdomain.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2026 QA and test automation. Delivered from Jamaica.</div>
+  </footer>
+</body>
+</html>
